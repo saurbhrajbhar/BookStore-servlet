@@ -1,0 +1,10 @@
+com\bookstore\servlet\HeaderServlet.class
+com\bookstore\listener\AppListener.class
+com\bookstore\servlet\LogoutServlet.class
+com\bookstore\model\Book.class
+com\bookstore\servlet\CartServlet.class
+com\bookstore\filter\AuthFilter.class
+com\bookstore\filter\LogFilter.class
+com\bookstore\servlet\CatalogServlet.class
+com\bookstore\servlet\CheckoutServlet.class
+com\bookstore\servlet\LoginServlet.class
